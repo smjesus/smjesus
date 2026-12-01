@@ -29,6 +29,7 @@ Mineiro, residente em Belo Horizonte, desenvolvedor Java (WEB), também trabalho
 
 ![spring][SPRING_BADGE]
 ![hibernate][Hibernate_BADGE]
+![Swagger](https://img.shields.io/badge/Swagger-%2385EA2D.svg?style=for-the-badge&logo=swagger&logoColor=black)
 
 <BR>
 
